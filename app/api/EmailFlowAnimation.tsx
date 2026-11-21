@@ -20,7 +20,7 @@ const STAGE_DETAILS: Record<StageId, { lines: string[]; badge?: string }> = {
   app: {
     lines: [
       "POST /api/signup",
-      '{ "email": "test@ditapi.info" }',
+      '{ "email": "test@lumenbay.info" }',
       "",
       "▶  Dispatching verification email…",
     ],
@@ -29,7 +29,7 @@ const STAGE_DETAILS: Record<StageId, { lines: string[]; badge?: string }> = {
     lines: [
       "EHLO mail.example.com",
       "250-STARTTLS",
-      "RCPT TO:<test@ditapi.info>",
+      "RCPT TO:<test@lumenbay.info>",
       "354 End data with <CR><LF>.<CR><LF>",
     ],
   },
@@ -54,7 +54,7 @@ const STAGE_DETAILS: Record<StageId, { lines: string[]; badge?: string }> = {
     lines: [
       '  "success": true,',
       '  "otp": "847291",',
-      '  "inbox": "test@ditapi.info",',
+      '  "inbox": "test@lumenbay.info",',
       '  "elapsed_ms": 183',
     ],
     badge: "✓ verified",

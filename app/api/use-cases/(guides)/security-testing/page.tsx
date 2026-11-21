@@ -49,7 +49,7 @@ TARGET_URL = "https://target-app.local/forgot-password"
 
 def run_poisoning_test():
     # 1. Provision target inbox
-    inbox = f"sec-target-{int(time.time())}@ditapi.info"
+    inbox = f"sec-target-{int(time.time())}@lumenbay.info"
     fce.inboxes.register(inbox)
 
     # 2. Trigger reset with malicious Host header
@@ -78,7 +78,7 @@ run_poisoning_test()`}
       {/* ── Rate Limit Testing ── */}
       <h2 id="rate-limits" className="text-lg font-semibold mt-10 mb-2">Auth Rate Limit Validation</h2>
       <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
-        Bypass IP-based or email-based rate limits during assessments by using hundreds of unique email identities on the fly. FreeCustom.Email's wildcard domains (e.g., anything@ditapi.info) and fresh domains feature ensure your traffic doesn't get blocked.
+        Bypass IP-based or email-based rate limits during assessments by using hundreds of unique email identities on the fly. FreeCustom.Email's wildcard domains (e.g., anything@lumenbay.info) and fresh domains feature ensure your traffic doesn't get blocked.
       </p>
       <CodeBlock
         language="bash"
@@ -86,7 +86,7 @@ run_poisoning_test()`}
 # Using the FCE CLI to generate unique emails in a loop for fuzzing
 
 for i in {1..50}; do
-  INBOX="fuzz-$i@ditapi.info"
+  INBOX="fuzz-$i@lumenbay.info"
   
   # Register
   fce register $INBOX --silent

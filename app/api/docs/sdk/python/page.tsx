@@ -54,7 +54,7 @@ from freecustom_email import FreeCustomEmail
 
 async def main():
     client = FreeCustomEmail(api_key="fce_your_api_key_here")
-    email = "test@ditube.info"
+    email = "test@haloforge.online"
 
     # 1. Create inbox (pass \`is_testing=True\` for zero-latency testing mode)
     await client.inboxes.register(email, is_testing=True)
@@ -111,10 +111,10 @@ await ws.wait()`} language="python" />
 client = FreeCustomEmail(api_key="fce_...", sync=True)
 
 # 1. Register
-client.inboxes.register("test@ditube.info", is_testing=True)
+client.inboxes.register("test@haloforge.online", is_testing=True)
 
 # 2. Wait
-otp = client.otp.wait_for("test@ditube.info")
+otp = client.otp.wait_for("test@haloforge.online")
 print("OTP:", otp)`} language="python" />
 
       {/* Mental Model */}
@@ -163,41 +163,41 @@ sync_client = FreeCustomEmail(api_key="fce_...", sync=True)`} language="python" 
 
       <h3 className="text-lg font-semibold mt-6 mb-3">Inboxes</h3>
       <CodeBlock code={`# Register
-await client.inboxes.register("mytest@ditube.info")
+await client.inboxes.register("mytest@haloforge.online")
 
 # List all registered inboxes
 inboxes = await client.inboxes.list()
 
 # Unregister
-await client.inboxes.unregister("mytest@ditube.info")`} language="python" />
+await client.inboxes.unregister("mytest@haloforge.online")`} language="python" />
 
       <h3 className="text-lg font-semibold mt-6 mb-3">Messages</h3>
       <CodeBlock code={`# List all messages
-messages = await client.messages.list("mytest@ditube.info")
+messages = await client.messages.list("mytest@haloforge.online")
 
 # Get a specific message
-msg = await client.messages.get("mytest@ditube.info", "D3vt8NnEQ")
+msg = await client.messages.get("mytest@haloforge.online", "D3vt8NnEQ")
 print(msg.subject, msg.otp)
 
 # Delete a message
-await client.messages.delete("mytest@ditube.info", "D3vt8NnEQ")
+await client.messages.delete("mytest@haloforge.online", "D3vt8NnEQ")
 
 # Wait for a message
-msg = await client.messages.wait_for("mytest@ditube.info", timeout=30)`} language="python" />
+msg = await client.messages.wait_for("mytest@haloforge.online", timeout=30)`} language="python" />
 
       <h3 className="text-lg font-semibold mt-6 mb-3">OTP</h3>
       <CodeBlock code={`# Get latest OTP
-result = await client.otp.get("mytest@ditube.info")
+result = await client.otp.get("mytest@haloforge.online")
 if result.otp:
     print(f"OTP: {result.otp}")
 
 # Wait for OTP
-otp = await client.otp.wait_for("mytest@ditube.info", timeout=30)
+otp = await client.otp.wait_for("mytest@haloforge.online", timeout=30)
 print(f"Got OTP: {otp}")`} language="python" />
 
       <h3 className="text-lg font-semibold mt-6 mb-3">Real-time WebSocket</h3>
       <CodeBlock code={`ws = client.realtime(
-    mailbox="mytest@ditube.info", 
+    mailbox="mytest@haloforge.online", 
     auto_reconnect=True
 )
 
@@ -225,7 +225,7 @@ await client.domains.remove_custom("mail.yourdomain.com")`} language="python" />
       <h3 className="text-lg font-semibold mt-6 mb-3">Webhooks</h3>
       <CodeBlock code={`# Register a webhook
 hook = await client.webhooks.register(
-    "mytest@ditube.info",
+    "mytest@haloforge.online",
     "https://your-server.com/hooks/email"
 )
 
@@ -252,7 +252,7 @@ usage = await client.account.usage()`} language="python" />
 )
 
 try:
-    otp = await client.otp.get("mytest@ditube.info")
+    otp = await client.otp.get("mytest@haloforge.online")
 except AuthError:
     print("Invalid API key")
 except PlanError as e:

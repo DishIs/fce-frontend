@@ -131,7 +131,7 @@
     "faq13_q": "Apa perbedaan antara surat gratis dan surat temp pro?",
     "faq13_a": "Tingkat gratis: instant temp mail, retensi email 24 jam, satu kotak masuk yang disimpan, tidak ada lampiran. Pro tier: domain kustom, penyimpanan email permanen (5GB), ekstraksi OTP otomatis, deteksi tautan verifikasi, kotak masuk tak terbatas, lampiran 25MB, dan akses API penuh.",
     "faq14_q": "Bagaimana saya membuat alamat email sementara?",
-    "faq14_a": "Buka FreeCustom.Email, ketik nama pengguna (misalnya nama saya), pilih domain dari daftar, dan alamat email temp Anda siap (misalnya myname@ditmail.info). Gunakan untuk mendaftar  email muncul di kotak masuk Anda secara real time. Tidak perlu pendaftaran.",
+    "faq14_a": "Buka FreeCustom.Email, ketik nama pengguna (misalnya nama saya), pilih domain dari daftar, dan alamat email temp Anda siap (misalnya myname@lumenbay.info). Gunakan untuk mendaftar  email muncul di kotak masuk Anda secara real time. Tidak perlu pendaftaran.",
     "faq15_q": "Apakah data saya pribadi saat menggunakan surat sementara?",
     "faq15_a": "Kami tidak menjual atau berbagi data Anda. Email diproses hanya untuk mengirimkannya ke kotak masuk surat sementara Anda dan, untuk pengguna Pro, untuk mengekstrak OTP dan tautan verifikasi secara otomatis. Kami menggunakan cookie minimal dan tidak melacak Anda di seluruh web. Lihat Kebijakan Privasi kami untuk rincian lengkap."
   },

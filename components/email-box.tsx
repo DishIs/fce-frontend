@@ -47,7 +47,7 @@ const FREE_PIN_MSG_LIMIT = 1;
 const FREE_PIN_INBOX_LIMIT = 1;
 
 const DOMAIN_SEED: FetchedDomain[] = [
-  { domain: "ditube.info", tier: "free", tags: [] }
+  { domain: "haloforge.online", tier: "free", tags: [] }
 ];
 
 const BRAND_CATEGORY_MAP: Record<string, string> = {
@@ -161,7 +161,7 @@ const safeJsonParse = <T,>(str: string | null, fallback: T): T => {
 const getPreferredDomain = (domains: string[], last: string | null, freeSet: Set<string>) =>
   (last && domains.includes(last))
     ? last
-    : (domains[0] && !freeSet.has(domains[0]) ? domains[0] : domains[0] || [...freeSet][0] || "ditube.info");
+    : (domains[0] && !freeSet.has(domains[0]) ? domains[0] : domains[0] || [...freeSet][0] || "haloforge.online");
 
 const fmtDate = (s: string) =>
   new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "numeric", minute: "numeric", hour12: true }).format(new Date(s));
@@ -950,9 +950,9 @@ export function EmailBox({ serverProfile }: EmailBoxProps) {
           let targetDomain: string;
           if (isPro && customDomainsFromProfile.length > 0) {
             const verified = customDomainsFromProfile.filter(d => d.verified);
-            targetDomain = verified[Math.floor(Math.random() * verified.length)]?.domain || allDomains[0] || 'ditube.info';
+            targetDomain = verified[Math.floor(Math.random() * verified.length)]?.domain || allDomains[0] || 'haloforge.online';
           } else {
-            targetDomain = freeDomains[0] || allDomains[0] || 'ditube.info';
+            targetDomain = freeDomains[0] || allDomains[0] || 'haloforge.online';
           }
           const freshEmail = generateRandomEmail(targetDomain, isPro);
           setEmail(freshEmail);

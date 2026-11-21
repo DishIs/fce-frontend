@@ -9,17 +9,17 @@ const CURL = `# 1. Register an inbox
 curl -X POST https://api2.freecustom.email/v1/inboxes \\
   -H "Authorization: Bearer fce_your_api_key" \\
   -H "Content-Type: application/json" \\
-  -d '{"inbox":"test@ditapi.info"}'
+  -d '{"inbox":"test@lumenbay.info"}'
 
 # 2. Get latest OTP
-curl "https://api2.freecustom.email/v1/inboxes/test@ditapi.info/otp" \\
+curl "https://api2.freecustom.email/v1/inboxes/test@lumenbay.info/otp" \\
   -H "Authorization: Bearer fce_your_api_key"`;
 
 const NODE = `import { FreecustomEmailClient } from 'freecustom-email';
 // npm install freecustom-email
 
 const client = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
-const email = 'test@ditapi.info';
+const email = 'test@lumenbay.info';
 
 await client.inboxes.register(email, true);
 await client.inboxes.startTest(email, 'signup-test-1');
@@ -38,7 +38,7 @@ from freecustom_email import FreeCustomEmail
 
 async def main():
     client = FreeCustomEmail(api_key=os.environ["FCE_API_KEY"])
-    email = "test@ditapi.info"
+    email = "test@lumenbay.info"
 
     await client.inboxes.register(email, is_testing=True)
     await client.inboxes.start_test(email, "signup-test-1")
@@ -65,7 +65,7 @@ import (
 
 func main() {
   key  := os.Getenv("FCE_API_KEY")
-  body, _ := json.Marshal(map[string]string{"inbox": "test@ditapi.info"})
+  body, _ := json.Marshal(map[string]string{"inbox": "test@lumenbay.info"})
 
   req, _ := http.NewRequest(
     "POST",

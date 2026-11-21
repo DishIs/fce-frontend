@@ -10,7 +10,7 @@ import { FreecustomEmailClient } from "freecustom-email";
 const fce = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
 
 test("signup with email verification", async ({ page }) => {
-  const inbox = \`pw-test-\${Date.now()}@ditapi.info\`;
+  const inbox = \`pw-test-\${Date.now()}@lumenbay.info\`;
   await fce.inboxes.register(inbox, true);
   await fce.inboxes.startTest(inbox, "e2e-signup");
 

@@ -10,7 +10,7 @@ const STAGES = [
     label: "SMTP Ingest",
     icon: Mail,
     lines: [
-      "RCPT TO:<test@ditapi.info>",
+      "RCPT TO:<test@lumenbay.info>",
       "DATA",
       "Subject: Your OTP",
       "From: service@example.com",
@@ -48,7 +48,7 @@ const STAGES = [
     lines: [
       '"success": true,',
       '"otp": "847291",',
-      '"inbox": "test@ditapi.info",',
+      '"inbox": "test@lumenbay.info",',
       '"verification_link": "…"',
     ],
     badge: "✓ verified",

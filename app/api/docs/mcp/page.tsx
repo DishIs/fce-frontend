@@ -138,7 +138,7 @@ export default function McpDocsPage() {
       </p>
       <p className="text-sm text-muted-foreground mb-2">
         <strong>Args:</strong> <code className="rounded bg-muted px-1 py-0.5 text-xs">inbox</code>{" "}
-        <span className="text-muted-foreground/60 text-xs">string · required</span> — The full email address (e.g. <code className="rounded bg-muted px-1 py-0.5 text-xs">hello@ditube.info</code>)
+        <span className="text-muted-foreground/60 text-xs">string · required</span> — The full email address (e.g. <code className="rounded bg-muted px-1 py-0.5 text-xs">hello@haloforge.online</code>)
       </p>
 
       <h4 id="extract-otp" className="text-sm font-semibold mt-6 mb-1">
@@ -162,7 +162,7 @@ export default function McpDocsPage() {
       <p className="text-sm text-muted-foreground mb-2">
         <strong>Args:</strong>{" "}
         <code className="rounded bg-muted px-1 py-0.5 text-xs">domain</code>{" "}
-        <span className="text-muted-foreground/60 text-xs">string · optional · default ditube.info</span>
+        <span className="text-muted-foreground/60 text-xs">string · optional · default haloforge.online</span>
         {" · "}
         <code className="rounded bg-muted px-1 py-0.5 text-xs">timeout</code>{" "}
         <span className="text-muted-foreground/60 text-xs">number (10-60) · optional · default 45</span>
@@ -484,7 +484,7 @@ curl -N "https://mcp.freecustom.email/sse?access_token=YOUR_API_KEY" \\
     "params": {
       "name": "create_and_wait_for_otp",
       "arguments": {
-        "domain": "ditube.info",
+        "domain": "haloforge.online",
         "timeout": 45
       }
     }

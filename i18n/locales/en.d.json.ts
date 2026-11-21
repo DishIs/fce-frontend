@@ -134,7 +134,7 @@ declare const messages: {
     "faq13_q": "What's the difference between free and Pro temp mail?",
     "faq13_a": "Free tier: instant temp mail, 24-hour email retention, one saved inbox, no attachments. Pro tier: custom domains, permanent email storage (5GB), automatic OTP extraction, verification link detection, unlimited inboxes, 25MB attachments, and full API access.",
     "faq14_q": "How do I create a temporary email address?",
-    "faq14_a": "Open FreeCustom.Email, type a username (e.g. myname), pick a domain from the list, and your temp mail address is ready (e.g. myname@ditmail.info). Use it for sign-ups — emails appear in your inbox in real time. No registration required.",
+    "faq14_a": "Open FreeCustom.Email, type a username (e.g. myname), pick a domain from the list, and your temp mail address is ready (e.g. myname@lumenbay.info). Use it for sign-ups — emails appear in your inbox in real time. No registration required.",
     "faq15_q": "Is my data private when using temp mail?",
     "faq15_a": "We don't sell or share your data. Emails are processed only to deliver them to your temp mail inbox and, for Pro users, to extract OTPs and verification links automatically. We use minimal cookies and don't track you across the web. See our Privacy Policy for full details."
   },

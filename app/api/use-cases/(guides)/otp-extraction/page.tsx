@@ -40,17 +40,17 @@ export default function OtpExtractionPage() {
 curl -X POST https://api2.freecustom.email/v1/inboxes \\
   -H "Authorization: Bearer fce_your_api_key" \\
   -H "Content-Type: application/json" \\
-  -d '{"inbox":"verify@ditapi.info"}'
+  -d '{"inbox":"verify@lumenbay.info"}'
 
 # 2. Trigger signup/verification on the target service
 # (your app code here)
 
 # 3. Wait for email (long-poll — Developer+ plan)
-curl "https://api2.freecustom.email/v1/inboxes/verify@ditapi.info/wait?timeout=30" \\
+curl "https://api2.freecustom.email/v1/inboxes/verify@lumenbay.info/wait?timeout=30" \\
   -H "Authorization: Bearer fce_your_api_key"
 
 # 4. Extract OTP
-curl "https://api2.freecustom.email/v1/inboxes/verify@ditapi.info/otp" \\
+curl "https://api2.freecustom.email/v1/inboxes/verify@lumenbay.info/otp" \\
   -H "Authorization: Bearer fce_your_api_key"`}
       />
       <CodeBlock
@@ -58,7 +58,7 @@ curl "https://api2.freecustom.email/v1/inboxes/verify@ditapi.info/otp" \\
         code={`{
   "success": true,
   "data": {
-    "inbox": "verify@ditapi.info",
+    "inbox": "verify@lumenbay.info",
     "otp": "847291",
     "verification_link": "https://acme.com/verify?token=abc123xyz",
     "from": "noreply@acme.com",
@@ -78,16 +78,16 @@ curl "https://api2.freecustom.email/v1/inboxes/verify@ditapi.info/otp" \\
 const client = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
 
 // Register inbox
-await client.inboxes.register("verify@ditapi.info");
+await client.inboxes.register("verify@lumenbay.info");
 
 // Trigger your signup flow here...
 
 // Wait for and extract OTP automatically
-const otp = await client.otp.waitFor("verify@ditapi.info");
+const otp = await client.otp.waitFor("verify@lumenbay.info");
 console.log("OTP:", otp); // "847291"
 
 // Or get OTP + verification link together (without waiting)
-const result = await client.otp.get("verify@ditapi.info");
+const result = await client.otp.get("verify@lumenbay.info");
 console.log(result.otp, result.verification_link);`}
       />
 
@@ -101,12 +101,12 @@ from freecustom_email import FreeCustomEmail
 client = FreeCustomEmail(api_key=os.environ["FCE_API_KEY"])
 
 async def main():
-    await client.inboxes.register("verify@ditapi.info")
+    await client.inboxes.register("verify@lumenbay.info")
     
     # Trigger your signup flow here...
     
     # Wait for and extract OTP automatically
-    otp = await client.otp.wait_for("verify@ditapi.info")
+    otp = await client.otp.wait_for("verify@lumenbay.info")
     print("OTP:", otp)
 
 asyncio.run(main())`}
@@ -121,7 +121,7 @@ asyncio.run(main())`}
       </p>
       <CodeBlock
         language="typescript"
-        code={`const result = await client.otp.waitFor("verify@ditapi.info");
+        code={`const result = await client.otp.waitFor("verify@lumenbay.info");
 
 if (result.verification_link) {
   // Navigate to the link in Playwright

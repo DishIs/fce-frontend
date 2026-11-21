@@ -26,7 +26,7 @@ const DOT_BG = {
 const ASCII_FRAGS = [
   { x: "2%",  y: "5%",  t: "EHLO api2.freecustom.email"     },
   { x: "72%", y: "4%",  t: "250 2.1.0 Ok"                   },
-  { x: "1%",  y: "55%", t: "RCPT TO:<inbox@ditmail.info>"    },
+  { x: "1%",  y: "55%", t: "RCPT TO:<inbox@lumenbay.info>"    },
   { x: "72%", y: "53%", t: "X-OTP: 847291"                  },
   { x: "2%",  y: "92%", t: "AUTH PLAIN"                      },
   { x: "71%", y: "90%", t: "MAIL FROM:<service@example.com>" },

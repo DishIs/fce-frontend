@@ -93,7 +93,7 @@ from freecustom_email import FreeCustomEmail
 fce = FreeCustomEmail(api_key=os.environ['FCE_API_KEY'], sync=True)
 
 @tool
-def create_inbox_and_wait_for_otp(domain: str = "ditapi.info", timeout: int = 45) -> dict:
+def create_inbox_and_wait_for_otp(domain: str = "lumenbay.info", timeout: int = 45) -> dict:
     """
     Creates a disposable email inbox and waits up to \`timeout\` seconds for
     an OTP email to arrive. Returns the inbox address and OTP.
@@ -153,7 +153,7 @@ class State(TypedDict):
 
 def provision_email_and_wait(state: State) -> State:
     """LangGraph node: create inbox + wait for OTP."""
-    inbox = f"graph-{int(time.time())}@ditapi.info"
+    inbox = f"graph-{int(time.time())}@lumenbay.info"
     fce.inboxes.register(inbox)
     
     # Ideally, trigger your app's signup request here before waiting
@@ -207,7 +207,7 @@ tools = [
 
 def call_fce(name: str, args: dict) -> str:
     if name == "create_inbox_and_wait_for_otp":
-        inbox = f"ai-{int(time.time())}@ditapi.info"
+        inbox = f"ai-{int(time.time())}@lumenbay.info"
         fce.inboxes.register(inbox)
         
         # Note: In a real flow, you'd tell the LLM the inbox first, let it

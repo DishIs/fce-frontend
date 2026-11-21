@@ -78,7 +78,7 @@ import { FreecustomEmailClient } from "freecustom-email";
 export const fce = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
 
 export async function createInbox(prefix = "ci"): Promise<string> {
-  const inbox = \`\${prefix}-\${Date.now()}-\${Math.random().toString(36).slice(2,6)}@ditapi.info\`;
+  const inbox = \`\${prefix}-\${Date.now()}-\${Math.random().toString(36).slice(2,6)}@lumenbay.info\`;
   await fce.inboxes.register(inbox);
   return inbox;
 }
@@ -158,7 +158,7 @@ fce = FreeCustomEmail(api_key=os.environ["FCE_API_KEY"], sync=True)
 @pytest.fixture
 def disposable_inbox():
     """Yields a unique inbox address; registers it before and unregisters after."""
-    inbox = f"pytest-{int(time.time())}@ditapi.info"
+    inbox = f"pytest-{int(time.time())}@lumenbay.info"
     fce.inboxes.register(inbox)
     
     yield inbox

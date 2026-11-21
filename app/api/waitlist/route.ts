@@ -6,8 +6,8 @@ import { verifyTurnstileToken } from "@/lib/turnstile";
 // Never exposed to the client — lives only on the server.
 const BLOCKED_DOMAINS = new Set([
   // ── Our own disposable service ──────────────────────────────────────────
-  "ditube.info",
-  "ditapi.info",
+  "haloforge.online",
+  "lumenbay.info",
 
   // ── Common disposable / temp-mail providers ─────────────────────────────
   "mailinator.com",

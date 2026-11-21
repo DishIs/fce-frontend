@@ -200,9 +200,9 @@ export default function N8nClient() {
                 </div>
                 <div className="p-5 space-y-2 font-mono text-xs">
                   {[
-                    { label: "Execute Command", cmd: "fce inbox add random", out: "dev-fy8x@ditcloud.info", color: "border-border" },
+                    { label: "Execute Command", cmd: "fce inbox add random", out: "dev-fy8x@echoharbor.in", color: "border-border" },
                     { label: "HTTP Request",    cmd: "POST /signup {email}", out: "200 OK — email sent",   color: "border-border" },
-                    { label: "Execute Command", cmd: "fce otp dev-fy8x@ditcloud.info", out: "OTP · 212342", color: "border-emerald-500/40", outColor: "text-emerald-400 font-semibold" },
+                    { label: "Execute Command", cmd: "fce otp dev-fy8x@echoharbor.in", out: "OTP · 212342", color: "border-emerald-500/40", outColor: "text-emerald-400 font-semibold" },
                     { label: "HTTP Request",    cmd: "POST /verify {otp: 212342}", out: "200 OK — verified", color: "border-emerald-500/40" },
                   ].map((node, i) => (
                     <div key={i}>

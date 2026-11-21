@@ -131,7 +131,7 @@
     "faq13_q": "Qual é a diferença entre o correio gratuito e o de tempo parcial?",
     "faq13_a": "Nível gratuito: correio instantâneo temporário, retenção de e-mail 24 horas, uma caixa de entrada salva, sem anexos. Nível Pro: domínios personalizados, armazenamento permanente de e-mail (5GB), extração automática de OTP, detecção de link de verificação, caixas de entrada ilimitadas, anexos de 25 MB e acesso completo à API.",
     "faq14_q": "Como faço um endereço de e-mail temporário?",
-    "faq14_a": "Abra FreeCustom.Email, digite um nome de usuário (por exemplo, o meu nome), escolha um domínio da lista e o seu endereço de correio temporário está pronto (por exemplo, myname@ditmail.info). Use-o para inscrições  emails aparecem na sua caixa de entrada em tempo real.",
+    "faq14_a": "Abra FreeCustom.Email, digite um nome de usuário (por exemplo, o meu nome), escolha um domínio da lista e o seu endereço de correio temporário está pronto (por exemplo, myname@lumenbay.info). Use-o para inscrições  emails aparecem na sua caixa de entrada em tempo real.",
     "faq15_q": "Os meus dados são privados quando usamos correio temporário?",
     "faq15_a": "Não vendemos ou compartilhamos seus dados. Os e-mails são processados apenas para enviá-los para sua caixa de entrada temporária e, para os usuários Pro, para extrair OTPs e links de verificação automaticamente. Usamos cookies mínimos e não o rastreamos na web. Consulte nossa Política de Privacidade para detalhes completos."
   },

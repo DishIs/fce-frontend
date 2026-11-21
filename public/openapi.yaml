@@ -127,10 +127,10 @@ paths:
         - name: inbox
           in: path
           required: true
-          description: The inbox to get timeline for (e.g. `test@ditube.info`).
+          description: The inbox to get timeline for (e.g. `test@haloforge.online`).
           schema:
             type: string
-          example: test@ditube.info
+          example: test@haloforge.online
         - name: test_id
           in: query
           required: false
@@ -250,10 +250,10 @@ paths:
         - name: inbox
           in: path
           required: true
-          description: The inbox to get insights for (e.g. `test@ditube.info`).
+          description: The inbox to get insights for (e.g. `test@haloforge.online`).
           schema:
             type: string
-          example: test@ditube.info
+          example: test@haloforge.online
       responses:
         '200':
           description: Success
@@ -357,15 +357,15 @@ paths:
                     count: 10
                     note: Upgrade to Growth plan to access additional pro domains.
                     data:
-                      - domain: ditube.info
+                      - domain: haloforge.online
                         tier: free
                         tags:
                           - popular
-                      - domain: ditplay.info
+                      - domain: haloforge.info
                         tier: free
                         tags:
                           - popular
-                      - domain: ditapi.info
+                      - domain: lumenbay.info
                         tier: free
                         tags: []
                       - domain: getnotify.io
@@ -382,16 +382,16 @@ paths:
                     count: 14
                     note: 'Growth/Enterprise plan: free + pro domains included.'
                     data:
-                      - domain: ditube.info
+                      - domain: haloforge.online
                         tier: free
                         tags:
                           - popular
-                      - domain: ditmail.pro
+                      - domain: letstalkbout.biz
                         tier: pro
                         tags:
                           - new
                           - featured
-                      - domain: mock-api.pro
+                      - domain: sqlcompiler.online
                         tier: pro
                         tags:
                           - new
@@ -430,7 +430,7 @@ paths:
                 success: true
                 count: 10
                 data:
-                  - domain: ditube.info
+                  - domain: haloforge.online
                     tier: free
                     tags:
                       - popular
@@ -438,7 +438,7 @@ paths:
                     expires_in_days: 147
                     expiring_soon: false
                     expired: false
-                  - domain: ditmail.pro
+                  - domain: letstalkbout.biz
                     tier: pro
                     tags:
                       - new
@@ -891,7 +891,7 @@ paths:
                 inbox:
                   type: string
                   format: email
-                  example: test@ditube.info
+                  example: test@haloforge.online
                 isTesting:
                   type: boolean
                   description: >
@@ -948,7 +948,7 @@ paths:
         - name: inbox
           in: path
           required: true
-          description: URL-encoded email address (e.g. test%40ditube.info)
+          description: URL-encoded email address (e.g. test%40haloforge.online)
           schema:
             type: string
       security:
@@ -1008,7 +1008,7 @@ paths:
           description: The inbox to start a test for.
           schema:
             type: string
-            example: test@ditube.info
+            example: test@haloforge.online
       requestBody:
         required: false
         content:
@@ -1038,7 +1038,7 @@ paths:
                         example: signup-test-1
                       inbox:
                         type: string
-                        example: test@ditube.info
+                        example: test@haloforge.online
                       started_at:
                         type: string
                         format: date-time
@@ -1482,7 +1482,7 @@ components:
       properties:
         domain:
           type: string
-          example: ditube.info
+          example: haloforge.online
           description: Bare domain name (no leading @).
         tier:
           type: string
@@ -2213,7 +2213,7 @@ x-websocket:
 
 
     **Connection:**
-    `wss://api2.freecustom.email/v1/ws?api_key=fce_...&mailbox=test@ditube.info`
+    `wss://api2.freecustom.email/v1/ws?api_key=fce_...&mailbox=test@haloforge.online`
 
 
     | Query param | Required | Description |

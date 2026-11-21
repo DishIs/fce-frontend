@@ -306,7 +306,7 @@ export default function OpenClawClient() {
                   {/* Agent response */}
                   <div className="space-y-1.5 text-muted-foreground">
                     <p><span className="text-emerald-500">▸</span> Running <code className="text-foreground">fce dev</code>…</p>
-                    <p className="pl-4 text-muted-foreground/70">Inbox ready: dev-fy8x@ditcloud.info</p>
+                    <p className="pl-4 text-muted-foreground/70">Inbox ready: dev-fy8x@echoharbor.in</p>
                     <p className="pl-4 text-muted-foreground/70">WebSocket connected · watching…</p>
                     <p><span className="text-emerald-500">▸</span> Email received (2.1s)</p>
                     <p className="pl-4 text-muted-foreground/70">FROM: "Dishant Singh" &lt;dishupandey57@gmail.com&gt;</p>

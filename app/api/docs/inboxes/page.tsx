@@ -66,12 +66,12 @@ export default function InboxesPage() {
       <CodeBlock code={`curl -X POST https://api2.freecustom.email/v1/inboxes \\
   -H "Authorization: Bearer fce_your_api_key" \\
   -H "Content-Type: application/json" \\
-  -d '{"inbox":"mytest@ditapi.info", "isTesting": true}'`} language="curl" />
+  -d '{"inbox":"mytest@lumenbay.info", "isTesting": true}'`} language="curl" />
       <h3 className="text-sm font-semibold mt-4 mb-1">Responses</h3>
       <ResponseBlock status={201} label="Inbox registered" body={`{
   "success": true,
   "data": {
-    "inbox": "mytest@ditapi.info",
+    "inbox": "mytest@lumenbay.info",
     "registered_at": "2026-03-04T10:00:00.000Z"
   }
 }`} />
@@ -94,7 +94,7 @@ export default function InboxesPage() {
       <ResponseBlock status={409} label="Already registered" body={`{
   "success": false,
   "error": "already_registered",
-  "message": "mytest@ditapi.info is already registered to this account."
+  "message": "mytest@lumenbay.info is already registered to this account."
 }`} />
 
       <h2 id="start-test" className="text-lg font-semibold mt-8 mb-2">POST /v1/inboxes/{`{inbox}`}/tests</h2>
@@ -117,7 +117,7 @@ export default function InboxesPage() {
           </tr>
         </tbody>
       </table>
-      <CodeBlock code={`curl -X POST https://api2.freecustom.email/v1/inboxes/mytest@ditapi.info/tests \\
+      <CodeBlock code={`curl -X POST https://api2.freecustom.email/v1/inboxes/mytest@lumenbay.info/tests \\
   -H "Authorization: Bearer fce_your_api_key" \\
   -H "Content-Type: application/json" \\
   -d '{"test_id":"e2e-signup-1"}'`} language="curl" />
@@ -126,7 +126,7 @@ export default function InboxesPage() {
   "success": true,
   "data": {
     "test_id": "e2e-signup-1",
-    "inbox": "mytest@ditapi.info",
+    "inbox": "mytest@lumenbay.info",
     "started_at": "2026-03-04T10:05:00.000Z"
   }
 }`} />
@@ -151,13 +151,13 @@ export default function InboxesPage() {
           </tr>
         </tbody>
       </table>
-      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@ditapi.info/timeline?test_id=e2e-signup-1" \\
+      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@lumenbay.info/timeline?test_id=e2e-signup-1" \\
   -H "Authorization: Bearer fce_your_api_key"`} language="curl" />
       <h3 className="text-sm font-semibold mt-4 mb-1">Responses</h3>
       <ResponseBlock status={200} label="Success" body={`{
   "success": true,
   "data": {
-    "inbox": "mytest@ditapi.info",
+    "inbox": "mytest@lumenbay.info",
     "events": [
       { "id": "evt_1", "type": "test_started", "timestamp": 1714152000000, "test_run_id": "e2e-signup-1" },
       { "id": "evt_2", "type": "smtp_rcpt_received", "timestamp": 1714152000500, "latency_ms": 500, "test_run_id": "e2e-signup-1" },
@@ -171,13 +171,13 @@ export default function InboxesPage() {
 
       <h2 id="insights" className="text-lg font-semibold mt-8 mb-2">GET /v1/inboxes/{`{inbox}`}/insights</h2>
       <p className="text-sm text-muted-foreground mb-2">Returns automated failure insights for a specific inbox. This analyzes the inbox activity and detects common issues with test flows.</p>
-      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@ditapi.info/insights" \\
+      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@lumenbay.info/insights" \\
   -H "Authorization: Bearer fce_your_api_key"`} language="curl" />
       <h3 className="text-sm font-semibold mt-4 mb-1">Responses</h3>
       <ResponseBlock status={200} label="Success" body={`{
   "success": true,
   "data": {
-    "inbox": "mytest@ditapi.info",
+    "inbox": "mytest@lumenbay.info",
     "insights": [
       { "type": "slow_delivery", "message": "Email took >3s" },
       { "type": "multiple_detected", "message": "Multiple emails detected" }
@@ -188,17 +188,17 @@ export default function InboxesPage() {
 
       <h2 id="delete" className="text-lg font-semibold mt-8 mb-2">DELETE /v1/inboxes/{`{inbox}`}</h2>
       <p className="text-sm text-muted-foreground mb-2">Unregisters the inbox. Path <code className="rounded bg-muted px-1 py-0.5 text-xs">inbox</code> must be URL-encoded (e.g. test%40freecustom.email).</p>
-      <CodeBlock code={`curl -X DELETE "https://api2.freecustom.email/v1/inboxes/mytest%40ditapi.info" \\
+      <CodeBlock code={`curl -X DELETE "https://api2.freecustom.email/v1/inboxes/mytest%40lumenbay.info" \\
   -H "Authorization: Bearer fce_your_api_key"`} language="curl" />
       <h3 className="text-sm font-semibold mt-4 mb-1">Responses</h3>
       <ResponseBlock status={200} label="Unregistered" body={`{
   "success": true,
-  "message": "mytest@ditapi.info has been unregistered."
+  "message": "mytest@lumenbay.info has been unregistered."
 }`} />
       <ResponseBlock status={404} label="Not registered" body={`{
   "success": false,
   "error": "not_found",
-  "message": "mytest@ditapi.info is not registered on this account."
+  "message": "mytest@lumenbay.info is not registered on this account."
 }`} />
 
       <DocPageNav prev={{ href: "/api/docs/authentication", label: "Authentication" }} next={{ href: "/api/docs/messages", label: "Reading messages" }} />

@@ -53,7 +53,7 @@ const fce = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
 
 test("signup with email verification", async ({ page }) => {
   // 1. Create a dynamic inbox
-  const inbox = \`pw-test-\${Date.now()}@ditapi.info\`;
+  const inbox = \`pw-test-\${Date.now()}@lumenbay.info\`;
   await fce.inboxes.register(inbox, true); // true = enable zero-latency testing timelines
   await fce.inboxes.startTest(inbox, "e2e-signup");
 
@@ -128,7 +128,7 @@ from freecustom_email import FreeCustomEmail
 fce = FreeCustomEmail(api_key=os.environ["FCE_API_KEY"], sync=True)
 
 def test_signup_with_otp():
-    inbox = f"sel-{int(time.time())}@ditapi.info"
+    inbox = f"sel-{int(time.time())}@lumenbay.info"
     fce.inboxes.register(inbox, is_testing=True) # Enables zero-latency timeline
     fce.inboxes.start_test(inbox, "sel-signup-test")
     

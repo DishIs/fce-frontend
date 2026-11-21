@@ -131,7 +131,7 @@
     "faq13_q": "Ücretsiz ve pro temp posta arasındaki fark nedir?",
     "faq13_a": "Ücretsiz seviye: anlık geçici posta, 24 saatlik e-posta saklama, bir kaydedilen posta kutusu, eklemler yok. Pro seviye: özel alanlar, kalıcı e-posta depolama (5GB), otomatik OTP çıkarma, doğrulama bağlantısı algılama, sınırsız posta kutusu, 25 MB eklemler ve tam API erişim.",
     "faq14_q": "Geçici bir e-posta adresini nasıl oluşturabilirim?",
-    "faq14_a": "FreeCustom.Email'i açın, bir kullanıcı adı (örneğin, benim adım) yazın, listeden bir alan seçin ve geçici posta adresiniz hazır (örneğin, myname@ditmail.info). Kayıt için kullanın  E-postalar posta kutunuzda gerçek zamanlı olarak görünür. Kayıt gerekmez.",
+    "faq14_a": "FreeCustom.Email'i açın, bir kullanıcı adı (örneğin, benim adım) yazın, listeden bir alan seçin ve geçici posta adresiniz hazır (örneğin, myname@lumenbay.info). Kayıt için kullanın  E-postalar posta kutunuzda gerçek zamanlı olarak görünür. Kayıt gerekmez.",
     "faq15_q": "Geçici posta kullanırken verilerim özel mi?",
     "faq15_a": "E-postalar yalnızca geçici posta kutusunuza teslim etmek ve Pro kullanıcıları için otomatik olarak OTP'leri ve doğrulama bağlantıları çıkarmak için işlenir. Minimum çerezler kullanırız ve web üzerinden sizi izlemez. Tam detaylar için Gizlilik Politikamız'ı görün."
   },

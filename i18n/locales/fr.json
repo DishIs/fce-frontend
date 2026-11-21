@@ -131,7 +131,7 @@
     "faq13_q": "Quelle est la différence entre le courrier gratuit et le courrier provisoire ?",
     "faq13_a": "Niveau gratuit: courrier instantané temporaire, 24 heures de rétention de courrier électronique, une boîte de réception enregistrée, pas de pièces jointes. Niveau Pro: domaines personnalisés, stockage permanent de courrier électronique (5 Go), extraction automatique OTP, détection de lien de vérification, boîtes de réception illimitées, pièces jointes de 25 Mo et accès complet API.",
     "faq14_q": "Comment créer une adresse e-mail temporaire ?",
-    "faq14_a": "Ouvrez FreeCustom.Email, tapez un nom d'utilisateur (par exemple, mon nom), choisissez un domaine de la liste, et votre adresse de courrier temporaire est prête (par exemple, myname@ditmail.info). Utilisez-le pour vous inscrire  les e-mails apparaissent dans votre boîte de réception en temps réel. Aucune inscription n'est requise.",
+    "faq14_a": "Ouvrez FreeCustom.Email, tapez un nom d'utilisateur (par exemple, mon nom), choisissez un domaine de la liste, et votre adresse de courrier temporaire est prête (par exemple, myname@lumenbay.info). Utilisez-le pour vous inscrire  les e-mails apparaissent dans votre boîte de réception en temps réel. Aucune inscription n'est requise.",
     "faq15_q": "Mes données sont-elles privées quand on utilise le courrier temporaire ?",
     "faq15_a": "Nous ne vendons pas ou ne partageons pas vos données. Les e-mails sont traités uniquement pour les livrer à votre boîte de réception temporaire et, pour les utilisateurs Pro, pour extraire automatiquement des OTP et des liens de vérification. Nous utilisons des cookies minimaux et nous ne vous suivons pas sur le Web. Voir notre politique de confidentialité pour plus de détails."
   },

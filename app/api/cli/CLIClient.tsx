@@ -100,10 +100,10 @@ changed 1 package in 5s`,
     cmd: "fce dev",
     highlight: true,
     badge: "⚡ Start here",
-    output: `  ·  Temporary inbox: dev-fy8x@ditcloud.info
+    output: `  ·  Temporary inbox: dev-fy8x@echoharbor.in
   ✓  Watching for emails...
 
-  ✓  Watching dev-fy8x@ditcloud.info   GROWTH
+  ✓  Watching dev-fy8x@echoharbor.in   GROWTH
   ·  Waiting for emails… (press Ctrl+C to stop)
 
 ────────────────────────────────────────────────────
@@ -130,7 +130,7 @@ changed 1 package in 5s`,
 {
     id: "otp",
     label: "OTP",
-    cmd: "fce otp dev-fy8x@ditcloud.info",
+    cmd: "fce otp dev-fy8x@echoharbor.in",
     output: `────────────────────────────────────────────────
   OTP
  ───────────────────────────────────────────────
@@ -143,10 +143,10 @@ changed 1 package in 5s`,
   {
     id: "timeline",
     label: "Timeline",
-    cmd: "fce timeline dev-fy8x@ditcloud.info",
+    cmd: "fce timeline dev-fy8x@echoharbor.in",
     highlight: true,
     badge: "🕐 New",
-    output: `Timeline for dev-fy8x@ditcloud.info:
+    output: `Timeline for dev-fy8x@echoharbor.in:
 - register (+15ms)
 - email_received (+2034ms)
 - otp_detected (+2100ms)
@@ -157,8 +157,8 @@ changed 1 package in 5s`,
   {
     id: "insights",
     label: "Insights",
-    cmd: "fce insights dev-fy8x@ditcloud.info",
-    output: `Insights for dev-fy8x@ditcloud.info:
+    cmd: "fce insights dev-fy8x@echoharbor.in",
+    output: `Insights for dev-fy8x@echoharbor.in:
 ! [timing] OTP detected after 45s — consider reducing timeout
 ! [deliverability] Gmail sending delays detected — check spam folder
   Analyzed: 2026-04-15T13:30:00Z`,
@@ -407,7 +407,7 @@ function DevShowcase() {
 
   const STEPS = [
     { icon: "·", text: "Registering random dev inbox…", color: "text-muted-foreground" },
-    { icon: "✓", text: "Inbox ready: dev-fy8x@ditcloud.info", color: "text-emerald-500" },
+    { icon: "✓", text: "Inbox ready: dev-fy8x@echoharbor.in", color: "text-emerald-500" },
     { icon: "✓", text: "Connecting WebSocket…", color: "text-emerald-500" },
     { icon: "·", text: "Watching for emails…  GROWTH", color: "text-muted-foreground" },
     { icon: "📧", text: "EMAIL RECEIVED", color: "text-foreground font-semibold", isEmail: true },
@@ -512,7 +512,7 @@ interface AppSt {
 
 // ─── Fake data helpers ──────────────────────────────────────────────────────
 
-const DOMAINS = ["ditube.info", "ditplay.info", "ditcloud.info", "ditapi.info", "ditgame.info", "ditmail.online"];
+const DOMAINS = ["haloforge.online", "haloforge.info", "echoharbor.in", "lumenbay.info", "lumenbay.info", "sqlcompiler.online"];
 const ADJS    = ["calm", "bold", "light", "swift", "bright", "cool", "free", "dark", "fast", "warm"];
 const NOUNS   = ["wave", "vale", "dusk", "pulse", "peak", "spark", "flow", "tide", "arc", "dawn"];
 
@@ -613,8 +613,8 @@ const getLoggedInState = (): Partial<AppSt> => {
   const m3: FakeMsg = { id: "JpW3DImT3", from: '"Stripe" <no-reply@stripe.com>', subj: "Stripe verification: 392841", time: "10:15:22", otp: "392841", body: "Your Stripe verification code: 392841\nValid for 10 minutes." };
   return {
     loggedIn: true, plan: "GROWTH", planLabel: "Growth", price: "$49/mo",
-    inboxes: ["demo@ditplay.info", "test@ditcloud.info"],
-    messages: { "demo@ditplay.info": [m2, m1], "test@ditcloud.info": [m3] },
+    inboxes: ["demo@haloforge.info", "test@echoharbor.in"],
+    messages: { "demo@haloforge.info": [m2, m1], "test@echoharbor.in": [m3] },
     credits: 0, reqUsed: 716, reqLimit: 2000000, appInboxes: 44,
   };
 };
@@ -1168,7 +1168,7 @@ function InteractiveTerminal() {
   // ─── suggestions ─────────────────────────────────────────────────────────
 
   const suggestions = app.loggedIn
-    ? ["fce dev", "fce status", `fce otp demo@ditplay.info`, "fce inbox list", "fce help"]
+    ? ["fce dev", "fce status", `fce otp demo@haloforge.info`, "fce inbox list", "fce help"]
     : ["fce login", "fce help", "fce version"];
 
   // ─── render ──────────────────────────────────────────────────────────────

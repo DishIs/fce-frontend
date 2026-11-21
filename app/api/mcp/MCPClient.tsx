@@ -725,12 +725,12 @@ function ToolCard({ tool }: { tool: (typeof TOOLS)[0] }) {
 
 // ─── Live Demo: Agent → OTP ────────────────────────────────────────────
 const DEMO_STEPS = [
-  { id:"call",    label:"Agent calls tool",    ms: 0,    code:`create_and_wait_for_otp({ domain:"ditapi.info", timeout:30 })`, color:"#3b82f6" },
-  { id:"inbox",   label:"Inbox provisioned",  ms: 700,  code:`inbox created → test_a8f2@ditapi.info`, color:"#8b5cf6" },
+  { id:"call",    label:"Agent calls tool",    ms: 0,    code:`create_and_wait_for_otp({ domain:"lumenbay.info", timeout:30 })`, color:"#3b82f6" },
+  { id:"inbox",   label:"Inbox provisioned",  ms: 700,  code:`inbox created → test_a8f2@lumenbay.info`, color:"#8b5cf6" },
   { id:"waiting", label:"Holding connection", ms: 1400, code:`// Long-poll active… waiting for email`, color:"#f59e0b" },
-  { id:"smtp",    label:"Email arrives",       ms: 2800, code:`SMTP RCPT TO:<test_a8f2@ditapi.info>\nSubject: Your verification code is 847291`, color:"#10b981" },
+  { id:"smtp",    label:"Email arrives",       ms: 2800, code:`SMTP RCPT TO:<test_a8f2@lumenbay.info>\nSubject: Your verification code is 847291`, color:"#10b981" },
   { id:"parse",   label:"OTP extracted",       ms: 3600, code:`OTP detected: "847291"\nLink: https://acme.com/verify?token=abc123`, color:"#10b981" },
-  { id:"return",  label:"Returned to agent",   ms: 4200, code:`{ success:true, otp:"847291",\n  inbox:"test_a8f2@ditapi.info",\n  elapsed_ms: 3241 }`, color:"#22c55e" },
+  { id:"return",  label:"Returned to agent",   ms: 4200, code:`{ success:true, otp:"847291",\n  inbox:"test_a8f2@lumenbay.info",\n  elapsed_ms: 3241 }`, color:"#22c55e" },
 ];
 
 function LiveDemoSection() {

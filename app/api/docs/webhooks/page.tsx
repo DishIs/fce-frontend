@@ -29,7 +29,7 @@ export default function WebhooksPage() {
   -H "Content-Type: application/json" \\
   -d '{
     "url": "https://your-server.com/callback",
-    "inbox": "target@ditapi.info"
+    "inbox": "target@lumenbay.info"
   }'`}
       />
       <h3 className="text-sm font-semibold mt-4 mb-2">Request body</h3>
@@ -68,7 +68,7 @@ export default function WebhooksPage() {
         body={`{
   "success": true,
   "id": "wh_01jqz4abc123",
-  "inbox": "target@ditapi.info",
+  "inbox": "target@lumenbay.info",
   "url": "https://your-server.com/callback"
 }`}
       />
@@ -104,7 +104,7 @@ export default function WebhooksPage() {
   "data": [
     {
       "_id": "wh_01jqz4abc123",
-      "inbox": "target@ditapi.info",
+      "inbox": "target@lumenbay.info",
       "url": "https://your-server.com/callback",
       "createdAt": "2026-03-04T10:00:00.000Z",
       "failureCount": 0
@@ -156,7 +156,7 @@ export default function WebhooksPage() {
         language="json"
         code={`{
   "event": "new_message",
-  "inbox": "target@ditapi.info",
+  "inbox": "target@lumenbay.info",
   "message": {
     "id": "msg_01jqz3k4m5n6p7q8",
     "from": "noreply@github.com",

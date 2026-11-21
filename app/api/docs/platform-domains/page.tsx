@@ -70,9 +70,9 @@ export default function PlatformDomainsPage() {
   "count": 10,
   "note": "Upgrade to Growth plan to access additional pro domains.",
   "data": [
-    { "domain": "ditube.info",  "tier": "free", "tags": ["popular"] },
-    { "domain": "ditplay.info", "tier": "free", "tags": ["popular"] },
-    { "domain": "ditapi.info",  "tier": "free", "tags": [] },
+    { "domain": "haloforge.online",  "tier": "free", "tags": ["popular"] },
+    { "domain": "haloforge.info", "tier": "free", "tags": ["popular"] },
+    { "domain": "lumenbay.info",  "tier": "free", "tags": [] },
     {
       "domain": "getnotify.io",
       "tier": "free",
@@ -92,9 +92,9 @@ export default function PlatformDomainsPage() {
   "count": 14,
   "note": "Growth/Enterprise plan: free + pro domains included.",
   "data": [
-    { "domain": "ditube.info",  "tier": "free", "tags": ["popular"] },
-    { "domain": "ditmail.pro",  "tier": "pro",  "tags": ["new", "featured"] },
-    { "domain": "mock-api.pro", "tier": "pro",  "tags": ["new", "featured"] }
+    { "domain": "haloforge.online",  "tier": "free", "tags": ["popular"] },
+    { "domain": "letstalkbout.biz",  "tier": "pro",  "tags": ["new", "featured"] },
+    { "domain": "sqlcompiler.online", "tier": "pro",  "tags": ["new", "featured"] }
   ]
 }`}
       />
@@ -119,7 +119,7 @@ export default function PlatformDomainsPage() {
   "count": 10,
   "data": [
     {
-      "domain": "ditube.info",
+      "domain": "haloforge.online",
       "tier": "free",
       "tags": ["popular"],
       "expires_at": "2026-08-01",
@@ -128,7 +128,7 @@ export default function PlatformDomainsPage() {
       "expired": false
     },
     {
-      "domain": "ditmail.pro",
+      "domain": "letstalkbout.biz",
       "tier": "pro",
       "tags": ["new", "featured"],
       "expires_at": "2026-09-05",

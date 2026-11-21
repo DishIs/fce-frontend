@@ -46,7 +46,7 @@ import { FreecustomEmailClient } from "freecustom-email";
 
 const fce = new FreecustomEmailClient({ apiKey: process.env.FCE_API_KEY! });
 
-const genInbox = () => \`user-\${randomBytes(4).toString("hex")}@ditapi.info\`;
+const genInbox = () => \`user-\${randomBytes(4).toString("hex")}@lumenbay.info\`;
 
 async function provisionInboxes(count: number): Promise<string[]> {
   const tasks = Array.from({ length: count }).map(async () => {
@@ -102,7 +102,7 @@ curl -X POST "https://api2.freecustom.email/v1/webhooks" \\
   -H "Authorization: Bearer fce_your_api_key" \\
   -H "Content-Type: application/json" \\
   -d '{
-    "inbox": "user-a1b2c3d4@ditapi.info",
+    "inbox": "user-a1b2c3d4@lumenbay.info",
     "url": "https://ci-runner.your-app.com/fce-callbacks"
   }'`}
       />

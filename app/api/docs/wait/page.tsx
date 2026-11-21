@@ -57,7 +57,7 @@ export default function WaitApiPage() {
         </table>
       </div>
 
-      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@ditapi.info/wait?timeout=45" \\
+      <CodeBlock code={`curl "https://api2.freecustom.email/v1/inboxes/mytest@lumenbay.info/wait?timeout=45" \\
   -H "Authorization: Bearer fce_your_api_key"`} language="curl" />
 
       <h3 className="text-sm font-semibold mt-6 mb-2">Responses</h3>

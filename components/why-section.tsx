@@ -24,7 +24,7 @@ async function getAvailableDomains(): Promise<string[]> {
     // silent fallback
   }
   // Hardcoded fallback — these are always visible to crawlers even if API fails
-  return ['ditube.info', 'ditmail.info'];
+  return ['haloforge.online', 'lumenbay.info'];
 }
 
 export async function WhySection() {
